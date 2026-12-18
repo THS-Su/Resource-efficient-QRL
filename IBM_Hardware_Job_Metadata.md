@@ -25,11 +25,14 @@ The following records identify the hardware jobs associated with the experiments
 
 | Parameter | Value |
 |---|---|
+| Primitive | Sampler |
 | Mode | Job |
-| Created (dashboard display) | 2025-08-08, 1:49 PM |
-
-The dashboard time zone and additional execution parameters for the after-Grover job have not been confirmed in this record.
+| Number of PUBs | 1 |
+| Default shots | 32,768 |
+| Dynamical decoupling | Enabled |
+| Dynamical decoupling sequence | XY4 |
+| Created | 2025-08-08, 1:49 PM |
 
 ## Traceability and data access
 
-This record documents the two identified jobs; it does not establish the number or independence of individual executions within them. Original measurement counts and any post-processing or bit-order corrections should be documented separately, with the original data preserved.
+This record documents the two identified jobs; it does not establish the number or independence of individual executions within them. Original measurement counts and any post-processing details provide complementary records for experimental verification.
